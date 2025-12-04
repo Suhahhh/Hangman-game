@@ -1,0 +1,53 @@
+[2024-09-20 09:52:01,324] INFO [_internal.py werkzeug _log (97)]: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2024-09-20 09:52:01,324] INFO [_internal.py werkzeug _log (97)]: [33mPress CTRL+C to quit[0m
+[2024-09-20 09:52:01,330] INFO [_internal.py werkzeug _log (97)]:  * Restarting with stat
+[2024-09-20 09:52:01,850] WARNING [_internal.py werkzeug _log (97)]:  * Debugger is active!
+[2024-09-20 09:52:01,866] INFO [_internal.py werkzeug _log (97)]:  * Debugger PIN: 970-219-191
+[2024-09-20 09:52:14,604] INFO [_internal.py werkzeug _log (97)]: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2024-09-20 09:52:14,604] INFO [_internal.py werkzeug _log (97)]: [33mPress CTRL+C to quit[0m
+[2024-09-20 09:52:14,611] INFO [_internal.py werkzeug _log (97)]:  * Restarting with stat
+[2024-09-20 09:52:15,182] WARNING [_internal.py werkzeug _log (97)]:  * Debugger is active!
+[2024-09-20 09:52:15,196] INFO [_internal.py werkzeug _log (97)]:  * Debugger PIN: 970-219-191
+[2024-09-20 09:52:36,351] INFO [_internal.py werkzeug _log (97)]: 127.0.0.1 - - [20/Sep/2024 09:52:36] "GET / HTTP/1.1" 200 -
+[2024-09-20 09:52:36,728] INFO [_internal.py werkzeug _log (97)]: 127.0.0.1 - - [20/Sep/2024 09:52:36] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+[2024-09-20 09:52:45,855] INFO [app.py root guess (46)]: Letter guessed: f. Lives: 6. Guessed letters: ['f'].
+[2024-09-20 09:52:45,855] INFO [app.py root guess (49)]: Letter not in secret word. Lives: 5. Guessed letters: ['f'].
+[2024-09-20 09:52:45,857] INFO [_internal.py werkzeug _log (97)]: 127.0.0.1 - - [20/Sep/2024 09:52:45] "POST /guess HTTP/1.1" 200 -
+[2024-09-20 09:53:06,085] INFO [app.py root guess (46)]: Letter guessed: g. Lives: 5. Guessed letters: ['f', 'g'].
+[2024-09-20 09:53:06,085] INFO [app.py root guess (49)]: Letter not in secret word. Lives: 4. Guessed letters: ['f', 'g'].
+[2024-09-20 09:53:06,085] INFO [_internal.py werkzeug _log (97)]: 127.0.0.1 - - [20/Sep/2024 09:53:06] "POST /guess HTTP/1.1" 200 -
+[2024-09-20 09:53:32,968] INFO [app.py root guess (46)]: Letter guessed: c. Lives: 4. Guessed letters: ['f', 'g', 'c'].
+[2024-09-20 09:53:32,968] INFO [app.py root guess (51)]: Letter in secret word. Lives: 4. Guessed letters: ['f', 'g', 'c'].
+[2024-09-20 09:53:32,968] INFO [_internal.py werkzeug _log (97)]: 127.0.0.1 - - [20/Sep/2024 09:53:32] "POST /guess HTTP/1.1" 200 -
+[2024-09-20 09:53:37,809] INFO [app.py root guess (46)]: Letter guessed: t. Lives: 4. Guessed letters: ['f', 'g', 'c', 't'].
+[2024-09-20 09:53:37,809] INFO [app.py root guess (51)]: Letter in secret word. Lives: 4. Guessed letters: ['f', 'g', 'c', 't'].
+[2024-09-20 09:53:37,809] INFO [_internal.py werkzeug _log (97)]: 127.0.0.1 - - [20/Sep/2024 09:53:37] "POST /guess HTTP/1.1" 200 -
+[2024-09-20 09:53:41,834] INFO [app.py root guess (46)]: Letter guessed: i. Lives: 4. Guessed letters: ['f', 'g', 'c', 't', 'i'].
+[2024-09-20 09:53:41,834] INFO [app.py root guess (49)]: Letter not in secret word. Lives: 3. Guessed letters: ['f', 'g', 'c', 't', 'i'].
+[2024-09-20 09:53:41,836] INFO [_internal.py werkzeug _log (97)]: 127.0.0.1 - - [20/Sep/2024 09:53:41] "POST /guess HTTP/1.1" 200 -
+[2024-09-20 09:53:44,503] INFO [app.py root guess (46)]: Letter guessed: n. Lives: 3. Guessed letters: ['f', 'g', 'c', 't', 'i', 'n'].
+[2024-09-20 09:53:44,503] INFO [app.py root guess (49)]: Letter not in secret word. Lives: 2. Guessed letters: ['f', 'g', 'c', 't', 'i', 'n'].
+[2024-09-20 09:53:44,504] INFO [_internal.py werkzeug _log (97)]: 127.0.0.1 - - [20/Sep/2024 09:53:44] "POST /guess HTTP/1.1" 200 -
+[2024-09-20 09:53:47,027] INFO [app.py root guess (46)]: Letter guessed: m. Lives: 2. Guessed letters: ['f', 'g', 'c', 't', 'i', 'n', 'm'].
+[2024-09-20 09:53:47,027] INFO [app.py root guess (51)]: Letter in secret word. Lives: 2. Guessed letters: ['f', 'g', 'c', 't', 'i', 'n', 'm'].
+[2024-09-20 09:53:47,027] INFO [_internal.py werkzeug _log (97)]: 127.0.0.1 - - [20/Sep/2024 09:53:47] "POST /guess HTTP/1.1" 200 -
+[2024-09-20 09:53:55,676] INFO [app.py root guess (46)]: Letter guessed: p. Lives: 2. Guessed letters: ['f', 'g', 'c', 't', 'i', 'n', 'm', 'p'].
+[2024-09-20 09:53:55,676] INFO [app.py root guess (51)]: Letter in secret word. Lives: 2. Guessed letters: ['f', 'g', 'c', 't', 'i', 'n', 'm', 'p'].
+[2024-09-20 09:53:55,676] INFO [_internal.py werkzeug _log (97)]: 127.0.0.1 - - [20/Sep/2024 09:53:55] "POST /guess HTTP/1.1" 200 -
+[2024-09-20 09:53:58,294] INFO [app.py root guess (46)]: Letter guessed: u. Lives: 2. Guessed letters: ['f', 'g', 'c', 't', 'i', 'n', 'm', 'p', 'u'].
+[2024-09-20 09:53:58,294] INFO [app.py root guess (51)]: Letter in secret word. Lives: 2. Guessed letters: ['f', 'g', 'c', 't', 'i', 'n', 'm', 'p', 'u'].
+[2024-09-20 09:53:58,294] INFO [_internal.py werkzeug _log (97)]: 127.0.0.1 - - [20/Sep/2024 09:53:58] "POST /guess HTTP/1.1" 200 -
+[2024-09-20 09:54:01,766] INFO [app.py root guess (46)]: Letter guessed: e. Lives: 2. Guessed letters: ['f', 'g', 'c', 't', 'i', 'n', 'm', 'p', 'u', 'e'].
+[2024-09-20 09:54:01,766] INFO [app.py root guess (51)]: Letter in secret word. Lives: 2. Guessed letters: ['f', 'g', 'c', 't', 'i', 'n', 'm', 'p', 'u', 'e'].
+[2024-09-20 09:54:01,766] INFO [_internal.py werkzeug _log (97)]: 127.0.0.1 - - [20/Sep/2024 09:54:01] "POST /guess HTTP/1.1" 200 -
+[2024-09-20 09:54:03,807] INFO [app.py root guess (46)]: Letter guessed: r. Lives: 2. Guessed letters: ['f', 'g', 'c', 't', 'i', 'n', 'm', 'p', 'u', 'e', 'r'].
+[2024-09-20 09:54:03,807] INFO [app.py root guess (51)]: Letter in secret word. Lives: 2. Guessed letters: ['f', 'g', 'c', 't', 'i', 'n', 'm', 'p', 'u', 'e', 'r'].
+[2024-09-20 09:54:03,809] INFO [_internal.py werkzeug _log (97)]: 127.0.0.1 - - [20/Sep/2024 09:54:03] "POST /guess HTTP/1.1" 200 -
+[2024-09-20 09:54:07,916] INFO [app.py root guess (46)]: Letter guessed: o. Lives: 2. Guessed letters: ['f', 'g', 'c', 't', 'i', 'n', 'm', 'p', 'u', 'e', 'r', 'o'].
+[2024-09-20 09:54:07,916] INFO [app.py root guess (51)]: Letter in secret word. Lives: 2. Guessed letters: ['f', 'g', 'c', 't', 'i', 'n', 'm', 'p', 'u', 'e', 'r', 'o'].
+[2024-09-20 09:54:07,916] INFO [app.py root guess (55)]: Word guessed. Lives: 2. Guessed letters: ['f', 'g', 'c', 't', 'i', 'n', 'm', 'p', 'u', 'e', 'r', 'o'].
+[2024-09-20 09:54:07,920] INFO [_internal.py werkzeug _log (97)]: 127.0.0.1 - - [20/Sep/2024 09:54:07] "[32mPOST /guess HTTP/1.1[0m" 302 -
+[2024-09-20 09:54:07,921] INFO [app.py root win (65)]: Word guessed. Lives: 2. Guessed letters: ['f', 'g', 'c', 't', 'i', 'n', 'm', 'p', 'u', 'e', 'r', 'o'].
+[2024-09-20 09:54:07,927] INFO [_internal.py werkzeug _log (97)]: 127.0.0.1 - - [20/Sep/2024 09:54:07] "GET /win HTTP/1.1" 200 -

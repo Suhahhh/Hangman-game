@@ -1,0 +1,75 @@
+[2025-06-23 14:36:19,771] INFO [_internal.py werkzeug _log (97)]: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-06-23 14:36:19,771] INFO [_internal.py werkzeug _log (97)]: [33mPress CTRL+C to quit[0m
+[2025-06-23 14:36:19,773] INFO [_internal.py werkzeug _log (97)]:  * Restarting with stat
+[2025-06-23 14:36:20,038] WARNING [_internal.py werkzeug _log (97)]:  * Debugger is active!
+[2025-06-23 14:36:20,042] INFO [_internal.py werkzeug _log (97)]:  * Debugger PIN: 700-797-436
+[2025-06-23 14:38:04,238] INFO [_internal.py werkzeug _log (97)]:  * Detected change in 'c:\\Users\\Fathima Suha\\Applications\\hangman\\app.py', reloading
+[2025-06-23 14:38:04,268] INFO [_internal.py werkzeug _log (97)]:  * Restarting with stat
+[2025-06-23 14:38:04,534] WARNING [_internal.py werkzeug _log (97)]:  * Debugger is active!
+[2025-06-23 14:38:04,537] INFO [_internal.py werkzeug _log (97)]:  * Debugger PIN: 700-797-436
+[2025-06-23 14:38:15,459] INFO [_internal.py werkzeug _log (97)]: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-06-23 14:38:15,459] INFO [_internal.py werkzeug _log (97)]: [33mPress CTRL+C to quit[0m
+[2025-06-23 14:38:15,460] INFO [_internal.py werkzeug _log (97)]:  * Restarting with stat
+[2025-06-23 14:38:15,729] WARNING [_internal.py werkzeug _log (97)]:  * Debugger is active!
+[2025-06-23 14:38:15,732] INFO [_internal.py werkzeug _log (97)]:  * Debugger PIN: 700-797-436
+[2025-06-23 14:45:11,942] INFO [_internal.py werkzeug _log (97)]: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-06-23 14:45:11,943] INFO [_internal.py werkzeug _log (97)]: [33mPress CTRL+C to quit[0m
+[2025-06-23 14:45:11,944] INFO [_internal.py werkzeug _log (97)]:  * Restarting with stat
+[2025-06-23 14:45:12,201] WARNING [_internal.py werkzeug _log (97)]:  * Debugger is active!
+[2025-06-23 14:45:12,204] INFO [_internal.py werkzeug _log (97)]:  * Debugger PIN: 700-797-436
+[2025-06-23 14:50:43,178] INFO [_internal.py werkzeug _log (97)]: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-06-23 14:50:43,178] INFO [_internal.py werkzeug _log (97)]: [33mPress CTRL+C to quit[0m
+[2025-06-23 14:50:43,179] INFO [_internal.py werkzeug _log (97)]:  * Restarting with stat
+[2025-06-23 14:50:43,421] WARNING [_internal.py werkzeug _log (97)]:  * Debugger is active!
+[2025-06-23 14:50:43,424] INFO [_internal.py werkzeug _log (97)]:  * Debugger PIN: 700-797-436
+[2025-06-23 14:51:21,438] INFO [_internal.py werkzeug _log (97)]: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-06-23 14:51:21,438] INFO [_internal.py werkzeug _log (97)]: [33mPress CTRL+C to quit[0m
+[2025-06-23 14:51:21,439] INFO [_internal.py werkzeug _log (97)]:  * Restarting with stat
+[2025-06-23 14:51:21,673] WARNING [_internal.py werkzeug _log (97)]:  * Debugger is active!
+[2025-06-23 14:51:21,676] INFO [_internal.py werkzeug _log (97)]:  * Debugger PIN: 700-797-436
+[2025-06-23 14:51:41,792] INFO [_internal.py werkzeug _log (97)]: 127.0.0.1 - - [23/Jun/2025 14:51:41] "GET / HTTP/1.1" 200 -
+[2025-06-23 14:51:41,825] INFO [_internal.py werkzeug _log (97)]: 127.0.0.1 - - [23/Jun/2025 14:51:41] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+[2025-06-23 14:53:06,046] INFO [app.py root guess (56)]: Letter guessed: g. Lives: 6. Guessed letters: ['g'].
+[2025-06-23 14:53:06,046] INFO [app.py root guess (59)]: Letter not in secret word. Lives: 5. Guessed letters: ['g'].
+[2025-06-23 14:53:06,047] INFO [_internal.py werkzeug _log (97)]: 127.0.0.1 - - [23/Jun/2025 14:53:06] "POST /guess HTTP/1.1" 200 -
+[2025-06-23 14:53:13,158] INFO [app.py root guess (56)]: Letter guessed: h. Lives: 5. Guessed letters: ['g', 'h'].
+[2025-06-23 14:53:13,158] INFO [app.py root guess (59)]: Letter not in secret word. Lives: 4. Guessed letters: ['g', 'h'].
+[2025-06-23 14:53:13,158] INFO [_internal.py werkzeug _log (97)]: 127.0.0.1 - - [23/Jun/2025 14:53:13] "POST /guess HTTP/1.1" 200 -
+[2025-06-23 14:53:15,493] INFO [app.py root guess (56)]: Letter guessed: i. Lives: 4. Guessed letters: ['g', 'h', 'i'].
+[2025-06-23 14:53:15,493] INFO [app.py root guess (61)]: Letter in secret word. Lives: 4. Guessed letters: ['g', 'h', 'i'].
+[2025-06-23 14:53:15,493] INFO [_internal.py werkzeug _log (97)]: 127.0.0.1 - - [23/Jun/2025 14:53:15] "POST /guess HTTP/1.1" 200 -
+[2025-06-23 14:53:23,058] INFO [app.py root guess (56)]: Letter guessed: f. Lives: 4. Guessed letters: ['g', 'h', 'i', 'f'].
+[2025-06-23 14:53:23,059] INFO [app.py root guess (59)]: Letter not in secret word. Lives: 3. Guessed letters: ['g', 'h', 'i', 'f'].
+[2025-06-23 14:53:23,059] INFO [_internal.py werkzeug _log (97)]: 127.0.0.1 - - [23/Jun/2025 14:53:23] "POST /guess HTTP/1.1" 200 -
+[2025-06-23 14:53:26,959] INFO [app.py root guess (56)]: Letter guessed: j. Lives: 3. Guessed letters: ['g', 'h', 'i', 'f', 'j'].
+[2025-06-23 14:53:26,959] INFO [app.py root guess (59)]: Letter not in secret word. Lives: 2. Guessed letters: ['g', 'h', 'i', 'f', 'j'].
+[2025-06-23 14:53:26,959] INFO [_internal.py werkzeug _log (97)]: 127.0.0.1 - - [23/Jun/2025 14:53:26] "POST /guess HTTP/1.1" 200 -
+[2025-06-23 14:53:30,643] INFO [app.py root guess (56)]: Letter guessed: s. Lives: 2. Guessed letters: ['g', 'h', 'i', 'f', 'j', 's'].
+[2025-06-23 14:53:30,643] INFO [app.py root guess (59)]: Letter not in secret word. Lives: 1. Guessed letters: ['g', 'h', 'i', 'f', 'j', 's'].
+[2025-06-23 14:53:30,643] INFO [_internal.py werkzeug _log (97)]: 127.0.0.1 - - [23/Jun/2025 14:53:30] "POST /guess HTTP/1.1" 200 -
+[2025-06-23 14:53:34,360] INFO [app.py root guess (56)]: Letter guessed: l. Lives: 1. Guessed letters: ['g', 'h', 'i', 'f', 'j', 's', 'l'].
+[2025-06-23 14:53:34,360] INFO [app.py root guess (59)]: Letter not in secret word. Lives: 0. Guessed letters: ['g', 'h', 'i', 'f', 'j', 's', 'l'].
+[2025-06-23 14:53:34,361] INFO [app.py root guess (68)]: Game over. Lives: 0. Guessed letters: ['g', 'h', 'i', 'f', 'j', 's', 'l'].
+[2025-06-23 14:53:34,361] INFO [_internal.py werkzeug _log (97)]: 127.0.0.1 - - [23/Jun/2025 14:53:34] "[32mPOST /guess HTTP/1.1[0m" 302 -
+[2025-06-23 14:53:34,364] INFO [app.py root lose (80)]: Game over. Lives: 0. Guessed letters: ['g', 'h', 'i', 'f', 'j', 's', 'l'].
+[2025-06-23 14:53:34,366] INFO [_internal.py werkzeug _log (97)]: 127.0.0.1 - - [23/Jun/2025 14:53:34] "GET /lose HTTP/1.1" 200 -
+[2025-06-23 14:53:37,319] INFO [app.py root play_again (85)]: Play again button clicked. Lives: 0. Guessed letters: ['g', 'h', 'i', 'f', 'j', 's', 'l'].
+[2025-06-23 14:53:37,319] INFO [app.py root reset_game (23)]: New game started. Secret word: finish. Lives: 6. Guessed letters: [].
+[2025-06-23 14:53:37,319] INFO [_internal.py werkzeug _log (97)]: 127.0.0.1 - - [23/Jun/2025 14:53:37] "[32mGET /play_again HTTP/1.1[0m" 302 -
+[2025-06-23 14:53:37,323] INFO [_internal.py werkzeug _log (97)]: 127.0.0.1 - - [23/Jun/2025 14:53:37] "GET / HTTP/1.1" 200 -
+[2025-06-23 14:54:15,985] INFO [_internal.py werkzeug _log (97)]: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-06-23 14:54:15,985] INFO [_internal.py werkzeug _log (97)]: [33mPress CTRL+C to quit[0m
+[2025-06-23 14:55:14,279] INFO [_internal.py werkzeug _log (97)]: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-06-23 14:55:14,279] INFO [_internal.py werkzeug _log (97)]: [33mPress CTRL+C to quit[0m
+[2025-06-23 14:55:14,280] INFO [_internal.py werkzeug _log (97)]:  * Restarting with stat
+[2025-06-23 14:55:14,556] WARNING [_internal.py werkzeug _log (97)]:  * Debugger is active!
+[2025-06-23 14:55:14,559] INFO [_internal.py werkzeug _log (97)]:  * Debugger PIN: 700-797-436
+[2025-06-23 14:55:23,202] INFO [_internal.py werkzeug _log (97)]: 127.0.0.1 - - [23/Jun/2025 14:55:23] "GET / HTTP/1.1" 200 -
+[2025-06-23 14:55:23,274] INFO [_internal.py werkzeug _log (97)]: 127.0.0.1 - - [23/Jun/2025 14:55:23] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
